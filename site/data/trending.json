@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T06:13:29Z",
+ "updated_at": "2026-12-17T13:32:17Z",
  "since": "daily",
  "languages": {
   "all": [
@@ -9,241 +9,201 @@
     "url": "https://github.com/openai/plugins",
     "description": "Star openai / plugins OpenAI Plugins",
     "language": "JavaScript",
-    "stars": 10405,
-    "forks": 1280,
-    "stars_today": 620
+    "stars": 10776,
+    "forks": 1309,
+    "stars_today": 1238
    },
    {
     "rank": 2,
-    "name": "danieldaeschle/rusty-teams",
-    "url": "https://github.com/danieldaeschle/rusty-teams",
-    "description": "Sponsor Star danieldaeschle / rusty-teams A fast, native Microsoft Teams chat client.",
-    "language": "Rust",
-    "stars": 2729,
-    "forks": 294,
-    "stars_today": 825
-   },
-   {
-    "rank": 3,
-    "name": "heygen-com/hyperframes",
-    "url": "https://github.com/heygen-com/hyperframes",
-    "description": "Star heygen-com / hyperframes Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-    "language": "TypeScript",
-    "stars": 108972,
-    "forks": 10156,
-    "stars_today": 2118
-   },
-   {
-    "rank": 4,
-    "name": "shanraisshan/claude-code-best-practice",
-    "url": "https://github.com/shanraisshan/claude-code-best-practice",
-    "description": "Star shanraisshan / claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect",
-    "language": "HTML",
-    "stars": 71611,
-    "forks": 7046,
-    "stars_today": 753
-   },
-   {
-    "rank": 5,
     "name": "mattpocock/skills",
     "url": "https://github.com/mattpocock/skills",
     "description": "Sponsor Star mattpocock / skills Skills for Real Engineers. Straight from my .agents directory.",
     "language": "Shell",
-    "stars": 349931,
-    "forks": 29679,
-    "stars_today": 1313
+    "stars": 350348,
+    "forks": 29714,
+    "stars_today": 1341
+   },
+   {
+    "rank": 3,
+    "name": "shanraisshan/claude-code-best-practice",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "description": "Star shanraisshan / claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect",
+    "language": "HTML",
+    "stars": 72005,
+    "forks": 7078,
+    "stars_today": 1270
+   },
+   {
+    "rank": 4,
+    "name": "google-gemini/gemini-skills",
+    "url": "https://github.com/google-gemini/gemini-skills",
+    "description": "Star google-gemini / gemini-skills Skills for the Gemini API, SDK and model/agent interactions",
+    "language": "Python",
+    "stars": 5696,
+    "forks": 630,
+    "stars_today": 242
+   },
+   {
+    "rank": 5,
+    "name": "danieldaeschle/rusty-teams",
+    "url": "https://github.com/danieldaeschle/rusty-teams",
+    "description": "Sponsor Star danieldaeschle / rusty-teams A fast, native Microsoft Teams chat client.",
+    "language": "Rust",
+    "stars": 2916,
+    "forks": 311,
+    "stars_today": 669
    },
    {
     "rank": 6,
-    "name": "BitterSecurity/Decepticon",
-    "url": "https://github.com/BitterSecurity/Decepticon",
-    "description": "Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team",
-    "language": "Python",
-    "stars": 18250,
-    "forks": 3136,
-    "stars_today": 2614
-   },
-   {
-    "rank": 7,
-    "name": "Zaneris/passenger",
-    "url": "https://github.com/Zaneris/passenger",
-    "description": "Star Zaneris / passenger An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XA",
-    "language": "C#",
-    "stars": 1965,
-    "forks": 143,
-    "stars_today": 523
-   },
-   {
-    "rank": 8,
-    "name": "horizon-rust/horizon",
-    "url": "https://github.com/horizon-rust/horizon",
-    "description": "Star horizon-rust / horizon Minecraft 26.3 rewritten in Rust.",
-    "language": "Rust",
-    "stars": 14945,
-    "forks": 2518,
-    "stars_today": 1040
-   },
-   {
-    "rank": 9,
-    "name": "jamwithai/production-agentic-rag-course",
-    "url": "https://github.com/jamwithai/production-agentic-rag-course",
-    "description": "",
-    "language": "Python",
-    "stars": 11024,
-    "forks": 2363,
-    "stars_today": 173
-   },
-   {
-    "rank": 10,
-    "name": "vllm-project/vllm-ascend",
-    "url": "https://github.com/vllm-project/vllm-ascend",
-    "description": "Sponsor Star vllm-project / vllm-ascend Community maintained hardware plugin for vLLM on Huawei Ascend",
-    "language": "Python",
-    "stars": 3410,
-    "forks": 3055,
-    "stars_today": 6
-   },
-   {
-    "rank": 11,
-    "name": "aquasecurity/trivy",
-    "url": "https://github.com/aquasecurity/trivy",
-    "description": "Star aquasecurity / trivy Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-    "language": "Go",
-    "stars": 40575,
-    "forks": 1071,
-    "stars_today": 48
-   },
-   {
-    "rank": 12,
     "name": "gofiber/fiber",
     "url": "https://github.com/gofiber/fiber",
     "description": "Sponsor Star gofiber / fiber ⚡️ Express inspired web framework written in Go",
     "language": "Go",
-    "stars": 40768,
-    "forks": 2240,
-    "stars_today": 33
+    "stars": 40859,
+    "forks": 2245,
+    "stars_today": 388
+   },
+   {
+    "rank": 7,
+    "name": "commaai/openpilot",
+    "url": "https://github.com/commaai/openpilot",
+    "description": "Star commaai / openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "language": "Python",
+    "stars": 64976,
+    "forks": 11559,
+    "stars_today": 359
+   },
+   {
+    "rank": 8,
+    "name": "aquasecurity/trivy",
+    "url": "https://github.com/aquasecurity/trivy",
+    "description": "Star aquasecurity / trivy Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "language": "Go",
+    "stars": 40688,
+    "forks": 1076,
+    "stars_today": 366
+   },
+   {
+    "rank": 9,
+    "name": "Zaneris/passenger",
+    "url": "https://github.com/Zaneris/passenger",
+    "description": "Star Zaneris / passenger An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XA",
+    "language": "C#",
+    "stars": 2056,
+    "forks": 147,
+    "stars_today": 388
+   },
+   {
+    "rank": 10,
+    "name": "BitterSecurity/Decepticon",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "description": "Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team",
+    "language": "Python",
+    "stars": 18654,
+    "forks": 3194,
+    "stars_today": 1432
+   },
+   {
+    "rank": 11,
+    "name": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "description": "Sponsor Star obra / superpowers An agentic skills framework &amp; software development methodology that works.",
+    "language": "Shell",
+    "stars": 339506,
+    "forks": 30229,
+    "stars_today": 576
    }
   ],
   "python": [
    {
     "rank": 1,
-    "name": "BitterSecurity/Decepticon",
-    "url": "https://github.com/BitterSecurity/Decepticon",
-    "description": "Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team",
+    "name": "google-gemini/gemini-skills",
+    "url": "https://github.com/google-gemini/gemini-skills",
+    "description": "Star google-gemini / gemini-skills Skills for the Gemini API, SDK and model/agent interactions",
     "language": "Python",
-    "stars": 18250,
-    "forks": 3136,
-    "stars_today": 2614
+    "stars": 5696,
+    "forks": 630,
+    "stars_today": 242
    },
    {
     "rank": 2,
-    "name": "jamwithai/production-agentic-rag-course",
-    "url": "https://github.com/jamwithai/production-agentic-rag-course",
-    "description": "",
-    "language": "Python",
-    "stars": 11024,
-    "forks": 2363,
-    "stars_today": 173
-   },
-   {
-    "rank": 3,
-    "name": "vllm-project/vllm-ascend",
-    "url": "https://github.com/vllm-project/vllm-ascend",
-    "description": "Sponsor Star vllm-project / vllm-ascend Community maintained hardware plugin for vLLM on Huawei Ascend",
-    "language": "Python",
-    "stars": 3410,
-    "forks": 3055,
-    "stars_today": 6
-   },
-   {
-    "rank": 4,
-    "name": "beenuar/AiSOC",
-    "url": "https://github.com/beenuar/AiSOC",
-    "description": "Star beenuar / AiSOC Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&amp;CK investigation, and a replayable decision ledger for every agent step. Self-hostable, ru",
-    "language": "Python",
-    "stars": 9044,
-    "forks": 1004,
-    "stars_today": 54
-   },
-   {
-    "rank": 5,
-    "name": "wshobson/agents",
-    "url": "https://github.com/wshobson/agents",
-    "description": "Sponsor Star wshobson / agents Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each",
-    "language": "Python",
-    "stars": 43858,
-    "forks": 4639,
-    "stars_today": 221
-   },
-   {
-    "rank": 6,
-    "name": "wagtail/wagtail",
-    "url": "https://github.com/wagtail/wagtail",
-    "description": "Star wagtail / wagtail A Django content management system focused on flexibility and user experience",
-    "language": "Python",
-    "stars": 20781,
-    "forks": 4770,
-    "stars_today": 9
-   },
-   {
-    "rank": 7,
-    "name": "anthropics/knowledge-work-plugins",
-    "url": "https://github.com/anthropics/knowledge-work-plugins",
-    "description": "Star anthropics / knowledge-work-plugins Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
-    "language": "Python",
-    "stars": 38327,
-    "forks": 4323,
-    "stars_today": 196
-   },
-   {
-    "rank": 8,
-    "name": "google-research/timesfm",
-    "url": "https://github.com/google-research/timesfm",
-    "description": "Star google-research / timesfm TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.",
-    "language": "Python",
-    "stars": 36455,
-    "forks": 3613,
-    "stars_today": 50
-   },
-   {
-    "rank": 9,
     "name": "commaai/openpilot",
     "url": "https://github.com/commaai/openpilot",
     "description": "Star commaai / openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
     "language": "Python",
-    "stars": 64867,
-    "forks": 11548,
+    "stars": 64976,
+    "forks": 11559,
     "stars_today": 359
    },
    {
-    "rank": 10,
-    "name": "Zie619/n8n-workflows",
-    "url": "https://github.com/Zie619/n8n-workflows",
-    "description": "Star Zie619 / n8n-workflows all of the workflows of n8n i could find (also from the site itself)",
+    "rank": 3,
+    "name": "BitterSecurity/Decepticon",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "description": "Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team",
     "language": "Python",
-    "stars": 57562,
-    "forks": 7742,
-    "stars_today": 25
+    "stars": 18654,
+    "forks": 3194,
+    "stars_today": 1432
    },
    {
-    "rank": 11,
+    "rank": 4,
+    "name": "vllm-project/vllm-ascend",
+    "url": "https://github.com/vllm-project/vllm-ascend",
+    "description": "Sponsor Star vllm-project / vllm-ascend Community maintained hardware plugin for vLLM on Huawei Ascend",
+    "language": "Python",
+    "stars": 3447,
+    "forks": 3066,
+    "stars_today": 157
+   },
+   {
+    "rank": 5,
+    "name": "anthropics/knowledge-work-plugins",
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "description": "Star anthropics / knowledge-work-plugins Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
+    "language": "Python",
+    "stars": 38356,
+    "forks": 4329,
+    "stars_today": 196
+   },
+   {
+    "rank": 6,
+    "name": "MemPalace/mempalace",
+    "url": "https://github.com/MemPalace/mempalace",
+    "description": "Star MemPalace / mempalace The best-benchmarked open-source AI memory system. And it's free.",
+    "language": "Python",
+    "stars": 60976,
+    "forks": 7693,
+    "stars_today": 18
+   },
+   {
+    "rank": 7,
+    "name": "Wan-Video/Wan2.1",
+    "url": "https://github.com/Wan-Video/Wan2.1",
+    "description": "Star Wan-Video / Wan2.1 Wan: Open and Advanced Large-Scale Video Generative Models",
+    "language": "Python",
+    "stars": 17711,
+    "forks": 4291,
+    "stars_today": 50
+   },
+   {
+    "rank": 8,
+    "name": "jamwithai/production-agentic-rag-course",
+    "url": "https://github.com/jamwithai/production-agentic-rag-course",
+    "description": "",
+    "language": "Python",
+    "stars": 11117,
+    "forks": 2374,
+    "stars_today": 442
+   },
+   {
+    "rank": 9,
     "name": "apache/superset",
     "url": "https://github.com/apache/superset",
     "description": "Star apache / superset Apache Superset is a Data Visualization and Data Exploration Platform",
     "language": "Python",
-    "stars": 75984,
+    "stars": 75995,
     "forks": 18715,
-    "stars_today": 35
-   },
-   {
-    "rank": 12,
-    "name": "odoo/odoo",
-    "url": "https://github.com/odoo/odoo",
-    "description": "Star odoo / odoo Odoo. Open Source Apps To Grow Your Business.",
-    "language": "Python",
-    "stars": 56538,
-    "forks": 34585,
-    "stars_today": 23
+    "stars_today": 32
    }
   ],
   "javascript": [
@@ -253,19 +213,19 @@
     "url": "https://github.com/openai/plugins",
     "description": "Star openai / plugins OpenAI Plugins",
     "language": "JavaScript",
-    "stars": 10405,
-    "forks": 1280,
-    "stars_today": 620
+    "stars": 10776,
+    "forks": 1309,
+    "stars_today": 1238
    },
    {
     "rank": 2,
-    "name": "mksglu/context-mode",
-    "url": "https://github.com/mksglu/context-mode",
-    "description": "Sponsor Star mksglu / context-mode Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Co",
+    "name": "openai/community-plugins",
+    "url": "https://github.com/openai/community-plugins",
+    "description": "",
     "language": "JavaScript",
-    "stars": 41862,
-    "forks": 2761,
-    "stars_today": 794
+    "stars": 63,
+    "forks": 37,
+    "stars_today": 13
    },
    {
     "rank": 3,
@@ -273,281 +233,301 @@
     "url": "https://github.com/addyosmani/agent-skills",
     "description": "Star addyosmani / agent-skills Production-grade engineering skills for AI coding agents.",
     "language": "JavaScript",
-    "stars": 125348,
-    "forks": 13066,
+    "stars": 125409,
+    "forks": 13075,
     "stars_today": 364
    },
    {
     "rank": 4,
+    "name": "poteto/hiring-without-whiteboards",
+    "url": "https://github.com/poteto/hiring-without-whiteboards",
+    "description": "Star poteto / hiring-without-whiteboards ⭐️ Companies that don't have a broken hiring process",
+    "language": "JavaScript",
+    "stars": 54350,
+    "forks": 4032,
+    "stars_today": 91
+   },
+   {
+    "rank": 5,
+    "name": "soumatheusgomes/vibe-coding-toolkit",
+    "url": "https://github.com/soumatheusgomes/vibe-coding-toolkit",
+    "description": "Star soumatheusgomes / vibe-coding-toolkit A curated, battle-tested AI-coding toolkit: Claude Code plugins, subagent orchestration, quality gates, and ready-to-copy prompts, extracted from real produc",
+    "language": "JavaScript",
+    "stars": 2681,
+    "forks": 428,
+    "stars_today": 6
+   },
+   {
+    "rank": 6,
+    "name": "gaotianliuyun/gao",
+    "url": "https://github.com/gaotianliuyun/gao",
+    "description": "Star gaotianliuyun / gao FongMi影视和tvbox配置文件，如果喜欢，请Fork自用。使用前请仔细阅读仓库说明，一旦使用将被视为你已了解。",
+    "language": "JavaScript",
+    "stars": 8436,
+    "forks": 2759,
+    "stars_today": 18
+   },
+   {
+    "rank": 7,
+    "name": "jaisurya-dev-art/rigby2d",
+    "url": "https://github.com/jaisurya-dev-art/rigby2d",
+    "description": "Sponsor Star jaisurya-dev-art / rigby2d Open-source 2D skeletal animation editor for games and film. AutoRig layered PSDs, animate with meshes, IK and physics, lip-sync from audio, render video, expor",
+    "language": "JavaScript",
+    "stars": 597,
+    "forks": 75,
+    "stars_today": 19
+   },
+   {
+    "rank": 8,
+    "name": "PenglongHuang/chinese-novelist-skill",
+    "url": "https://github.com/PenglongHuang/chinese-novelist-skill",
+    "description": "Star PenglongHuang / chinese-novelist-skill 🎭 AI 写小说：从零生成 10-50 章完整中文小说，三层问答 · 创作记忆 · 悬念钩子 · 自动校验，长篇网文连载皆宜｜开源免费，适配主流 agent harness｜🤝 Infistar.cc 赞助 · 注册送 $5｜AI novel writing skill",
+    "language": "JavaScript",
+    "stars": 6473,
+    "forks": 880,
+    "stars_today": 41
+   },
+   {
+    "rank": 9,
     "name": "maboloshi/github-chinese",
     "url": "https://github.com/maboloshi/github-chinese",
     "description": "Star maboloshi / github-chinese GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
     "language": "JavaScript",
-    "stars": 41114,
-    "forks": 2247,
+    "stars": 41200,
+    "forks": 2250,
     "stars_today": 148
    },
    {
-    "rank": 5,
-    "name": "jonobr1/two.js",
-    "url": "https://github.com/jonobr1/two.js",
-    "description": "Sponsor Star jonobr1 / two.js A renderer agnostic two-dimensional drawing api for the web",
+    "rank": 10,
+    "name": "vercel/next.js",
+    "url": "https://github.com/vercel/next.js",
+    "description": "Star vercel / next.js The React Framework",
     "language": "JavaScript",
-    "stars": 9016,
-    "forks": 508,
-    "stars_today": 55
+    "stars": 144069,
+    "forks": 32180,
+    "stars_today": 33
    },
    {
-    "rank": 6,
-    "name": "mattdesl/gifenc",
-    "url": "https://github.com/mattdesl/gifenc",
-    "description": "Star mattdesl / gifenc fast GIF encoding",
+    "rank": 11,
+    "name": "FB208/OpenBidKit_Yibiao",
+    "url": "https://github.com/FB208/OpenBidKit_Yibiao",
+    "description": "Star FB208 / OpenBidKit_Yibiao 开箱即用的AI标书编写工具，标书AI生成工具，投标工具箱、知识库、标书查重、废标项检查，完全开源免费，欢迎使用",
     "language": "JavaScript",
-    "stars": 589,
-    "forks": 53,
-    "stars_today": 48
+    "stars": 3520,
+    "forks": 914,
+    "stars_today": 14
    },
    {
-    "rank": 7,
-    "name": "DefiLlama/DefiLlama-Adapters",
-    "url": "https://github.com/DefiLlama/DefiLlama-Adapters",
-    "description": "",
+    "rank": 12,
+    "name": "HiveForensics-AI/knolo-core",
+    "url": "https://github.com/HiveForensics-AI/knolo-core",
+    "description": "Sponsor Star HiveForensics-AI / knolo-core The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it ",
     "language": "JavaScript",
-    "stars": 1287,
-    "forks": 8142,
-    "stars_today": 0
+    "stars": 223,
+    "forks": 188,
+    "stars_today": 1
    }
   ],
   "go": [
    {
     "rank": 1,
-    "name": "aquasecurity/trivy",
-    "url": "https://github.com/aquasecurity/trivy",
-    "description": "Star aquasecurity / trivy Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-    "language": "Go",
-    "stars": 40575,
-    "forks": 1071,
-    "stars_today": 48
-   },
-   {
-    "rank": 2,
     "name": "gofiber/fiber",
     "url": "https://github.com/gofiber/fiber",
     "description": "Sponsor Star gofiber / fiber ⚡️ Express inspired web framework written in Go",
     "language": "Go",
-    "stars": 40768,
-    "forks": 2240,
-    "stars_today": 33
+    "stars": 40859,
+    "forks": 2245,
+    "stars_today": 388
+   },
+   {
+    "rank": 2,
+    "name": "aquasecurity/trivy",
+    "url": "https://github.com/aquasecurity/trivy",
+    "description": "Star aquasecurity / trivy Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "language": "Go",
+    "stars": 40688,
+    "forks": 1076,
+    "stars_today": 366
    },
    {
     "rank": 3,
-    "name": "grafana/grafana",
-    "url": "https://github.com/grafana/grafana",
-    "description": "Star grafana / grafana The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, ",
+    "name": "komari-monitor/komari",
+    "url": "https://github.com/komari-monitor/komari",
+    "description": "Star komari-monitor / komari A simple server monitor tool.",
     "language": "Go",
-    "stars": 78574,
-    "forks": 15090,
-    "stars_today": 19
+    "stars": 7710,
+    "forks": 860,
+    "stars_today": 41
    },
    {
     "rank": 4,
-    "name": "cockroachdb/cockroach",
-    "url": "https://github.com/cockroachdb/cockroach",
-    "description": "Star cockroachdb / cockroach CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.",
+    "name": "skyhook-io/radar",
+    "url": "https://github.com/skyhook-io/radar",
+    "description": "Star skyhook-io / radar The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live s",
     "language": "Go",
-    "stars": 32674,
-    "forks": 4191,
-    "stars_today": 4
+    "stars": 4476,
+    "forks": 298,
+    "stars_today": 17
    },
    {
     "rank": 5,
-    "name": "moby/moby",
-    "url": "https://github.com/moby/moby",
-    "description": "Star moby / moby The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
+    "name": "vxcontrol/pentagi",
+    "url": "https://github.com/vxcontrol/pentagi",
+    "description": "Star vxcontrol / pentagi Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
     "language": "Go",
-    "stars": 72391,
-    "forks": 19278,
-    "stars_today": 8
+    "stars": 36401,
+    "forks": 6008,
+    "stars_today": 91
    },
    {
     "rank": 6,
-    "name": "BaaRai/ARTEX",
-    "url": "https://github.com/BaaRai/ARTEX",
-    "description": "Star BaaRai / ARTEX ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "name": "seaweedfs/seaweedfs",
+    "url": "https://github.com/seaweedfs/seaweedfs",
+    "description": "Star seaweedfs / seaweedfs SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O",
     "language": "Go",
-    "stars": 44296,
-    "forks": 15902,
-    "stars_today": 1276
+    "stars": 36633,
+    "forks": 3177,
+    "stars_today": 25
    },
    {
     "rank": 7,
-    "name": "sirupsen/logrus",
-    "url": "https://github.com/sirupsen/logrus",
-    "description": "Star sirupsen / logrus Structured, pluggable logging for Go.",
+    "name": "traefik/traefik",
+    "url": "https://github.com/traefik/traefik",
+    "description": "Sponsor Star traefik / traefik The Cloud Native Application Proxy",
     "language": "Go",
-    "stars": 25773,
-    "forks": 2388,
-    "stars_today": 0
+    "stars": 65996,
+    "forks": 6378,
+    "stars_today": 20
    },
    {
     "rank": 8,
-    "name": "NdoleStudio/httpsms",
-    "url": "https://github.com/NdoleStudio/httpsms",
-    "description": "Sponsor Star NdoleStudio / httpsms Send and receive SMS messages using your Android phone programmatically via a simple HTTP API with end to end encryption supported.",
-    "language": "Go",
-    "stars": 7332,
-    "forks": 1299,
-    "stars_today": 11
-   },
-   {
-    "rank": 9,
-    "name": "docker/compose",
-    "url": "https://github.com/docker/compose",
-    "description": "Star docker / compose Define and run multi-container applications with Docker",
-    "language": "Go",
-    "stars": 39284,
-    "forks": 6010,
-    "stars_today": 37
-   },
-   {
-    "rank": 10,
-    "name": "HelixDB/helix-foundry",
-    "url": "https://github.com/HelixDB/helix-foundry",
-    "description": "Star HelixDB / helix-foundry Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db",
-    "language": "Go",
-    "stars": 2702,
-    "forks": 364,
-    "stars_today": 78
-   },
-   {
-    "rank": 11,
-    "name": "misakano7545/workbuddy2api-panel",
-    "url": "https://github.com/misakano7545/workbuddy2api-panel",
-    "description": "Star misakano7545 / workbuddy2api-panel 把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
-    "language": "Go",
-    "stars": 1985,
-    "forks": 484,
-    "stars_today": 40
-   },
-   {
-    "rank": 12,
-    "name": "sundowndev/phoneinfoga",
-    "url": "https://github.com/sundowndev/phoneinfoga",
-    "description": "Sponsor Star sundowndev / phoneinfoga Information gathering framework for phone numbers",
-    "language": "Go",
-    "stars": 18968,
-    "forks": 6569,
-    "stars_today": 39
-   },
-   {
-    "rank": 13,
-    "name": "yreidev/workbuddy2api-panel",
-    "url": "https://github.com/yreidev/workbuddy2api-panel",
-    "description": "Star yreidev / workbuddy2api-panel 把腾讯 WorkBuddy 账号变成 OpenAI 兼容 API 的多账号网关。请求头照官方桌面端逐项对齐，主备入口 + HTTPDNS 自动切换，国内 / 国际双域合池，企业号可用 Claude，签到与成长任务全自动，React 管理面板支持一键更新。原版 workbuddy2api-panel 的持续同步增强版，Docker",
-    "language": "Go",
-    "stars": 323,
-    "forks": 75,
-    "stars_today": 5
-   },
-   {
-    "rank": 14,
-    "name": "kyverno/kyverno",
-    "url": "https://github.com/kyverno/kyverno",
-    "description": "Star kyverno / kyverno Unified Policy as Code",
-    "language": "Go",
-    "stars": 8457,
-    "forks": 1832,
-    "stars_today": 4
-   },
-   {
-    "rank": 15,
-    "name": "go-gorm/gorm",
-    "url": "https://github.com/go-gorm/gorm",
-    "description": "Star go-gorm / gorm The fantastic ORM library for Golang, aims to be developer friendly",
-    "language": "Go",
-    "stars": 40029,
-    "forks": 4259,
-    "stars_today": 5
-   },
-   {
-    "rank": 16,
-    "name": "open-telemetry/opentelemetry-collector-contrib",
-    "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib",
-    "description": "Star open-telemetry / opentelemetry-collector-contrib Contrib repository for the OpenTelemetry Collector",
-    "language": "Go",
-    "stars": 5107,
-    "forks": 4242,
-    "stars_today": 1
-   },
-   {
-    "rank": 17,
-    "name": "gitleaks/gitleaks",
-    "url": "https://github.com/gitleaks/gitleaks",
-    "description": "Star gitleaks / gitleaks Find secrets with Gitleaks 🔑",
-    "language": "Go",
-    "stars": 31877,
-    "forks": 2486,
-    "stars_today": 31
-   },
-   {
-    "rank": 18,
-    "name": "argoproj/argo-rollouts",
-    "url": "https://github.com/argoproj/argo-rollouts",
-    "description": "Star argoproj / argo-rollouts Progressive Delivery for Kubernetes",
-    "language": "Go",
-    "stars": 3655,
-    "forks": 1292,
-    "stars_today": 1
-   },
-   {
-    "rank": 19,
-    "name": "rclone/rclone",
-    "url": "https://github.com/rclone/rclone",
-    "description": "Sponsor Star rclone / rclone \"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
-    "language": "Go",
-    "stars": 61742,
-    "forks": 5871,
-    "stars_today": 29
-   },
-   {
-    "rank": 20,
     "name": "yetone/magpie",
     "url": "https://github.com/yetone/magpie",
     "description": "Star yetone / magpie Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the",
     "language": "Go",
-    "stars": 49631,
-    "forks": 4674,
-    "stars_today": 404
+    "stars": 49822,
+    "forks": 4689,
+    "stars_today": 407
    },
    {
-    "rank": 21,
-    "name": "open-telemetry/opentelemetry-collector",
-    "url": "https://github.com/open-telemetry/opentelemetry-collector",
-    "description": "Star open-telemetry / opentelemetry-collector OpenTelemetry Collector",
+    "rank": 9,
+    "name": "temporalio/temporal",
+    "url": "https://github.com/temporalio/temporal",
+    "description": "Star temporalio / temporal Temporal service",
     "language": "Go",
-    "stars": 7881,
-    "forks": 2421,
+    "stars": 25130,
+    "forks": 2223,
+    "stars_today": 24
+   },
+   {
+    "rank": 10,
+    "name": "go-acme/lego",
+    "url": "https://github.com/go-acme/lego",
+    "description": "Sponsor Star go-acme / lego Let's Encrypt/ACME client and library written in Go",
+    "language": "Go",
+    "stars": 10108,
+    "forks": 1205,
+    "stars_today": 10
+   },
+   {
+    "rank": 11,
+    "name": "dsx-ai-factory/run-ai",
+    "url": "https://github.com/dsx-ai-factory/run-ai",
+    "description": "Star dsx-ai-factory / run-ai Run:ai is the AI workload orchestration platform for Kubernetes. This monorepo contains the control plane services, in-cluster Kubernetes operator/controllers, shared libr",
+    "language": "Go",
+    "stars": 818,
+    "forks": 169,
+    "stars_today": 3
+   },
+   {
+    "rank": 12,
+    "name": "golangci/golangci-lint",
+    "url": "https://github.com/golangci/golangci-lint",
+    "description": "Sponsor Star golangci / golangci-lint Fast linters runner for Go",
+    "language": "Go",
+    "stars": 19603,
+    "forks": 1654,
+    "stars_today": 3
+   },
+   {
+    "rank": 13,
+    "name": "zeromicro/go-zero",
+    "url": "https://github.com/zeromicro/go-zero",
+    "description": "Sponsor Star zeromicro / go-zero A cloud-native Go microservices framework with cli tool for productivity.",
+    "language": "Go",
+    "stars": 33477,
+    "forks": 4338,
     "stars_today": 5
    },
    {
-    "rank": 22,
-    "name": "Wei-Shaw/sub2api",
-    "url": "https://github.com/Wei-Shaw/sub2api",
-    "description": "Star Wei-Shaw / sub2api Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
+    "rank": 14,
+    "name": "argoproj/argo-workflows",
+    "url": "https://github.com/argoproj/argo-workflows",
+    "description": "Star argoproj / argo-workflows Workflow Engine for Kubernetes",
     "language": "Go",
-    "stars": 47625,
-    "forks": 10377,
-    "stars_today": 104
+    "stars": 17164,
+    "forks": 3776,
+    "stars_today": 4
    },
    {
-    "rank": 23,
-    "name": "grafana/gcx",
-    "url": "https://github.com/grafana/gcx",
-    "description": "Star grafana / gcx A CLI for managing Grafana and Grafana Cloud resources. Optimized for agentic usage.",
+    "rank": 15,
+    "name": "kedacore/keda",
+    "url": "https://github.com/kedacore/keda",
+    "description": "Star kedacore / keda KEDA is a Kubernetes-based Event Driven Autoscaling component. It provides event driven scale for any container running in Kubernetes",
     "language": "Go",
-    "stars": 868,
-    "forks": 83,
-    "stars_today": 1
+    "stars": 10782,
+    "forks": 1640,
+    "stars_today": 3
+   },
+   {
+    "rank": 16,
+    "name": "gitleaks/gitleaks",
+    "url": "https://github.com/gitleaks/gitleaks",
+    "description": "Star gitleaks / gitleaks Find secrets with Gitleaks 🔑",
+    "language": "Go",
+    "stars": 31896,
+    "forks": 2486,
+    "stars_today": 49
+   },
+   {
+    "rank": 17,
+    "name": "Christ9038/Ydisks-Xianyu-Helper",
+    "url": "https://github.com/Christ9038/Ydisks-Xianyu-Helper",
+    "description": "Star Christ9038 / Ydisks-Xianyu-Helper 闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建",
+    "language": "Go",
+    "stars": 2712,
+    "forks": 709,
+    "stars_today": 18
+   },
+   {
+    "rank": 18,
+    "name": "sundowndev/phoneinfoga",
+    "url": "https://github.com/sundowndev/phoneinfoga",
+    "description": "Sponsor Star sundowndev / phoneinfoga Information gathering framework for phone numbers",
+    "language": "Go",
+    "stars": 18982,
+    "forks": 6577,
+    "stars_today": 50
+   },
+   {
+    "rank": 19,
+    "name": "go-vikunja/vikunja",
+    "url": "https://github.com/go-vikunja/vikunja",
+    "description": "Star go-vikunja / vikunja The task manager you actually own.",
+    "language": "Go",
+    "stars": 6377,
+    "forks": 930,
+    "stars_today": 6
+   },
+   {
+    "rank": 20,
+    "name": "open-telemetry/opentelemetry-collector-contrib",
+    "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib",
+    "description": "Star open-telemetry / opentelemetry-collector-contrib Contrib repository for the OpenTelemetry Collector",
+    "language": "Go",
+    "stars": 5108,
+    "forks": 4242,
+    "stars_today": 4
    }
   ]
  }
