@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T20:01:01Z",
+ "updated_at": "2027-01-01T07:20:39Z",
  "since": "daily",
  "languages": {
   "all": [
@@ -9,9 +9,9 @@
     "url": "https://github.com/0x0funky/agent-sprite-forge",
     "description": "Star 0x0funky / agent-sprite-forge Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
     "language": "Python",
-    "stars": 15832,
-    "forks": 1285,
-    "stars_today": 1251
+    "stars": 16195,
+    "forks": 1313,
+    "stars_today": 1260
    },
    {
     "rank": 2,
@@ -19,9 +19,9 @@
     "url": "https://github.com/mattpocock/skills",
     "description": "Sponsor Star mattpocock / skills Skills for Real Engineers. Straight from my .agents directory.",
     "language": "Shell",
-    "stars": 363473,
-    "forks": 30734,
-    "stars_today": 1482
+    "stars": 363853,
+    "forks": 30774,
+    "stars_today": 1489
    },
    {
     "rank": 3,
@@ -29,9 +29,9 @@
     "url": "https://github.com/KeygraphHQ/shannon",
     "description": "Star KeygraphHQ / shannon Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before ",
     "language": "TypeScript",
-    "stars": 55922,
-    "forks": 6604,
-    "stars_today": 178
+    "stars": 56111,
+    "forks": 6624,
+    "stars_today": 207
    },
    {
     "rank": 4,
@@ -39,9 +39,9 @@
     "url": "https://github.com/opendatalab/MinerU",
     "description": "Star opendatalab / MinerU Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
     "language": "Python",
-    "stars": 90450,
-    "forks": 7266,
-    "stars_today": 971
+    "stars": 90769,
+    "forks": 7285,
+    "stars_today": 968
    },
    {
     "rank": 5,
@@ -49,9 +49,9 @@
     "url": "https://github.com/soxoj/maigret",
     "description": "Sponsor Star soxoj / maigret 🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
     "language": "Python",
-    "stars": 42827,
-    "forks": 3570,
-    "stars_today": 134
+    "stars": 43137,
+    "forks": 3587,
+    "stars_today": 152
    },
    {
     "rank": 6,
@@ -59,9 +59,9 @@
     "url": "https://github.com/firecrawl/firecrawl",
     "description": "Star firecrawl / firecrawl Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
     "language": "TypeScript",
-    "stars": 227234,
-    "forks": 11846,
-    "stars_today": 1192
+    "stars": 227598,
+    "forks": 11872,
+    "stars_today": 1189
    },
    {
     "rank": 7,
@@ -69,9 +69,9 @@
     "url": "https://github.com/shinyobjectz/raea",
     "description": "Star shinyobjectz / raea Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Win",
     "language": "TypeScript",
-    "stars": 9370,
-    "forks": 681,
-    "stars_today": 430
+    "stars": 9860,
+    "forks": 703,
+    "stars_today": 318
    },
    {
     "rank": 8,
@@ -79,9 +79,9 @@
     "url": "https://github.com/hatchet-dev/hatchet",
     "description": "Star hatchet-dev / hatchet 🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
     "language": "Go",
-    "stars": 8701,
-    "forks": 594,
-    "stars_today": 22
+    "stars": 8847,
+    "forks": 603,
+    "stars_today": 35
    },
    {
     "rank": 9,
@@ -89,9 +89,9 @@
     "url": "https://github.com/bytedance/deer-flow",
     "description": "Star bytedance / deer-flow An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it han",
     "language": "Python",
-    "stars": 88194,
-    "forks": 12639,
-    "stars_today": 403
+    "stars": 88425,
+    "forks": 12668,
+    "stars_today": 376
    },
    {
     "rank": 10,
@@ -99,9 +99,9 @@
     "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
     "description": "Star physicsdolphin / nv-uefi-unlocker UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt",
     "language": "Rust",
-    "stars": 7575,
-    "forks": 540,
-    "stars_today": 1777
+    "stars": 8109,
+    "forks": 567,
+    "stars_today": 1774
    },
    {
     "rank": 11,
@@ -109,9 +109,9 @@
     "url": "https://github.com/OpenBMB/MiniCPM-o",
     "description": "Star OpenBMB / MiniCPM-o See, listen, and speak while thinking and acting.",
     "language": "Python",
-    "stars": 27985,
-    "forks": 2201,
-    "stars_today": 208
+    "stars": 28140,
+    "forks": 2215,
+    "stars_today": 213
    }
   ],
   "python": [
@@ -121,9 +121,9 @@
     "url": "https://github.com/0x0funky/agent-sprite-forge",
     "description": "Star 0x0funky / agent-sprite-forge Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
     "language": "Python",
-    "stars": 15832,
-    "forks": 1285,
-    "stars_today": 1251
+    "stars": 16195,
+    "forks": 1313,
+    "stars_today": 1260
    },
    {
     "rank": 2,
@@ -131,9 +131,9 @@
     "url": "https://github.com/opendatalab/MinerU",
     "description": "Star opendatalab / MinerU Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
     "language": "Python",
-    "stars": 90450,
-    "forks": 7266,
-    "stars_today": 971
+    "stars": 90769,
+    "forks": 7285,
+    "stars_today": 968
    },
    {
     "rank": 3,
@@ -141,9 +141,9 @@
     "url": "https://github.com/soxoj/maigret",
     "description": "Sponsor Star soxoj / maigret 🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
     "language": "Python",
-    "stars": 42827,
-    "forks": 3570,
-    "stars_today": 134
+    "stars": 43137,
+    "forks": 3587,
+    "stars_today": 152
    },
    {
     "rank": 4,
@@ -151,9 +151,9 @@
     "url": "https://github.com/bytedance/deer-flow",
     "description": "Star bytedance / deer-flow An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it han",
     "language": "Python",
-    "stars": 88194,
-    "forks": 12639,
-    "stars_today": 403
+    "stars": 88425,
+    "forks": 12668,
+    "stars_today": 376
    },
    {
     "rank": 5,
@@ -161,9 +161,9 @@
     "url": "https://github.com/OpenBMB/MiniCPM-o",
     "description": "Star OpenBMB / MiniCPM-o See, listen, and speak while thinking and acting.",
     "language": "Python",
-    "stars": 27985,
-    "forks": 2201,
-    "stars_today": 208
+    "stars": 28140,
+    "forks": 2215,
+    "stars_today": 213
    },
    {
     "rank": 6,
@@ -171,9 +171,9 @@
     "url": "https://github.com/MakazhanAlpamys/Soup",
     "description": "Star MakazhanAlpamys / Soup Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.",
     "language": "Python",
-    "stars": 11494,
-    "forks": 1896,
-    "stars_today": 36
+    "stars": 11503,
+    "forks": 1898,
+    "stars_today": 27
    },
    {
     "rank": 7,
@@ -181,9 +181,9 @@
     "url": "https://github.com/yushui2022/Moltskin-Browser",
     "description": "Star yushui2022 / Moltskin-Browser Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity ",
     "language": "Python",
-    "stars": 3164,
-    "forks": 472,
-    "stars_today": 586
+    "stars": 3256,
+    "forks": 493,
+    "stars_today": 503
    },
    {
     "rank": 8,
@@ -191,9 +191,9 @@
     "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
     "description": "Sponsor Star ZhuLinsen / daily_stock_analysis LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision d",
     "language": "Python",
-    "stars": 79218,
-    "forks": 60571,
-    "stars_today": 243
+    "stars": 79257,
+    "forks": 60585,
+    "stars_today": 196
    },
    {
     "rank": 9,
@@ -201,9 +201,9 @@
     "url": "https://github.com/huggingface/speech-to-speech",
     "description": "Star huggingface / speech-to-speech Build voice agents with open-source models",
     "language": "Python",
-    "stars": 14351,
-    "forks": 1782,
-    "stars_today": 214
+    "stars": 14405,
+    "forks": 1789,
+    "stars_today": 258
    },
    {
     "rank": 10,
@@ -211,9 +211,9 @@
     "url": "https://github.com/NousResearch/hermes-agent",
     "description": "Star NousResearch / hermes-agent The agent that grows with you",
     "language": "Python",
-    "stars": 278554,
-    "forks": 64028,
-    "stars_today": 676
+    "stars": 278625,
+    "forks": 64065,
+    "stars_today": 619
    },
    {
     "rank": 11,
@@ -221,9 +221,9 @@
     "url": "https://github.com/OpenBMB/VoxCPM",
     "description": "Star OpenBMB / VoxCPM VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
     "language": "Python",
-    "stars": 47128,
-    "forks": 5317,
-    "stars_today": 767
+    "stars": 47159,
+    "forks": 5325,
+    "stars_today": 683
    },
    {
     "rank": 12,
@@ -231,9 +231,9 @@
     "url": "https://github.com/BitterSecurity/Decepticon",
     "description": "Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team",
     "language": "Python",
-    "stars": 33052,
-    "forks": 5824,
-    "stars_today": 1524
+    "stars": 33375,
+    "forks": 5904,
+    "stars_today": 1413
    },
    {
     "rank": 13,
@@ -241,9 +241,9 @@
     "url": "https://github.com/headroomlabs-ai/headroom",
     "description": "Star headroomlabs-ai / headroom Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, p",
     "language": "Python",
-    "stars": 82856,
-    "forks": 6604,
-    "stars_today": 61
+    "stars": 82875,
+    "forks": 6605,
+    "stars_today": 54
    },
    {
     "rank": 14,
@@ -251,9 +251,9 @@
     "url": "https://github.com/unslothai/unsloth",
     "description": "Sponsor Star unslothai / unsloth Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
     "language": "Python",
-    "stars": 86230,
-    "forks": 8096,
-    "stars_today": 334
+    "stars": 86297,
+    "forks": 8109,
+    "stars_today": 336
    },
    {
     "rank": 15,
@@ -261,9 +261,9 @@
     "url": "https://github.com/mvanhorn/last30days-skill",
     "description": "Star mvanhorn / last30days-skill The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
     "language": "Python",
-    "stars": 89169,
-    "forks": 7953,
-    "stars_today": 200
+    "stars": 89220,
+    "forks": 7964,
+    "stars_today": 178
    },
    {
     "rank": 16,
@@ -271,19 +271,9 @@
     "url": "https://github.com/Akkudoktor-EOS/EOS",
     "description": "Star Akkudoktor-EOS / EOS This repository features an Energy Optimization System (EOS) that optimizes energy distribution, usage for batteries, heat pumps&amp; household devices. It includes predictiv",
     "language": "Python",
-    "stars": 2063,
+    "stars": 2068,
     "forks": 204,
     "stars_today": 15
-   },
-   {
-    "rank": 17,
-    "name": "uernamezzj/WorkBuddy-Prompt-Patcher",
-    "url": "https://github.com/uernamezzj/WorkBuddy-Prompt-Patcher",
-    "description": "Star uernamezzj / WorkBuddy-Prompt-Patcher WorkBuddy desktop client system prompt backup/patching/customization tool",
-    "language": "Python",
-    "stars": 2135,
-    "forks": 480,
-    "stars_today": 75
    }
   ],
   "javascript": [
@@ -293,9 +283,9 @@
     "url": "https://github.com/cloudflare/security-audit-skill",
     "description": "Star cloudflare / security-audit-skill A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
     "language": "JavaScript",
-    "stars": 91529,
+    "stars": 91559,
     "forks": 6341,
-    "stars_today": 202
+    "stars_today": 182
    },
    {
     "rank": 2,
@@ -303,9 +293,9 @@
     "url": "https://github.com/poteto/hiring-without-whiteboards",
     "description": "Star poteto / hiring-without-whiteboards ⭐️ Companies that don't have a broken hiring process",
     "language": "JavaScript",
-    "stars": 55028,
-    "forks": 4058,
-    "stars_today": 120
+    "stars": 55060,
+    "forks": 4060,
+    "stars_today": 117
    },
    {
     "rank": 3,
@@ -313,9 +303,9 @@
     "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
     "description": "Star Ebony-Vinyl / dsh-our-free-model 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余",
     "language": "JavaScript",
-    "stars": 103790,
-    "forks": 3052,
-    "stars_today": 505
+    "stars": 103924,
+    "forks": 3055,
+    "stars_today": 444
    },
    {
     "rank": 4,
@@ -323,9 +313,9 @@
     "url": "https://github.com/coreyhaines31/marketingskills",
     "description": "Sponsor Star coreyhaines31 / marketingskills Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
     "language": "JavaScript",
-    "stars": 70362,
-    "forks": 10531,
-    "stars_today": 717
+    "stars": 70440,
+    "forks": 10545,
+    "stars_today": 568
    },
    {
     "rank": 5,
@@ -333,9 +323,9 @@
     "url": "https://github.com/HeyPuter/everything",
     "description": "Star HeyPuter / everything We're rebuilding and open-sourcing the world’s software from scratch.",
     "language": "JavaScript",
-    "stars": 19222,
-    "forks": 1827,
-    "stars_today": 515
+    "stars": 19370,
+    "forks": 1838,
+    "stars_today": 513
    },
    {
     "rank": 6,
@@ -343,9 +333,9 @@
     "url": "https://github.com/decolua/9router",
     "description": "Star decolua / 9router Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit ",
     "language": "JavaScript",
-    "stars": 33822,
-    "forks": 6605,
-    "stars_today": 37
+    "stars": 33832,
+    "forks": 6609,
+    "stars_today": 42
    },
    {
     "rank": 7,
@@ -353,9 +343,9 @@
     "url": "https://github.com/schlagmichdoch/PairDrop",
     "description": "Sponsor Star schlagmichdoch / PairDrop PairDrop: Transfer Files Cross-Platform. No Setup, No Signup.",
     "language": "JavaScript",
-    "stars": 12147,
-    "forks": 774,
-    "stars_today": 9
+    "stars": 12153,
+    "forks": 776,
+    "stars_today": 10
    },
    {
     "rank": 8,
@@ -363,9 +353,9 @@
     "url": "https://github.com/Leonxlnx/taste-skill",
     "description": "Sponsor Star Leonxlnx / taste-skill Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
     "language": "JavaScript",
-    "stars": 135879,
-    "forks": 9247,
-    "stars_today": 520
+    "stars": 136014,
+    "forks": 9256,
+    "stars_today": 491
    },
    {
     "rank": 9,
@@ -373,9 +363,9 @@
     "url": "https://github.com/bilawalsidhu/gods-eye-view",
     "description": "Star bilawalsidhu / gods-eye-view God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site:",
     "language": "JavaScript",
-    "stars": 70901,
-    "forks": 14085,
-    "stars_today": 204
+    "stars": 70956,
+    "forks": 14095,
+    "stars_today": 162
    },
    {
     "rank": 10,
@@ -383,9 +373,9 @@
     "url": "https://github.com/citrolabs/ego-lite",
     "description": "Star citrolabs / ego-lite The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing",
     "language": "JavaScript",
-    "stars": 30773,
-    "forks": 1734,
-    "stars_today": 178
+    "stars": 30828,
+    "forks": 1737,
+    "stars_today": 161
    },
    {
     "rank": 11,
@@ -393,9 +383,9 @@
     "url": "https://github.com/louislam/uptime-kuma",
     "description": "Sponsor Star louislam / uptime-kuma A fancy self-hosted monitoring tool",
     "language": "JavaScript",
-    "stars": 96134,
+    "stars": 96141,
     "forks": 9022,
-    "stars_today": 56
+    "stars_today": 39
    }
   ],
   "go": [
@@ -405,9 +395,9 @@
     "url": "https://github.com/hatchet-dev/hatchet",
     "description": "Star hatchet-dev / hatchet 🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
     "language": "Go",
-    "stars": 8701,
-    "forks": 594,
-    "stars_today": 22
+    "stars": 8847,
+    "forks": 603,
+    "stars_today": 35
    },
    {
     "rank": 2,
@@ -415,9 +405,9 @@
     "url": "https://github.com/BaaRai/ARTEX",
     "description": "Star BaaRai / ARTEX ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
     "language": "Go",
-    "stars": 60868,
-    "forks": 21964,
-    "stars_today": 1354
+    "stars": 61196,
+    "forks": 22088,
+    "stars_today": 1420
    },
    {
     "rank": 3,
@@ -425,9 +415,9 @@
     "url": "https://github.com/jiwoochris/artex-global",
     "description": "Star jiwoochris / artex-global Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, de",
     "language": "Go",
-    "stars": 7065,
-    "forks": 4958,
-    "stars_today": 33
+    "stars": 7075,
+    "forks": 4963,
+    "stars_today": 34
    },
    {
     "rank": 4,
@@ -435,8 +425,8 @@
     "url": "https://github.com/meshery/meshery",
     "description": "Star meshery / meshery Meshery, the cloud native manager",
     "language": "Go",
-    "stars": 12824,
-    "forks": 4746,
+    "stars": 12832,
+    "forks": 4749,
     "stars_today": 30
    },
    {
@@ -445,9 +435,9 @@
     "url": "https://github.com/runkids/skillshare",
     "description": "Star runkids / skillshare 📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.",
     "language": "Go",
-    "stars": 3950,
-    "forks": 302,
-    "stars_today": 24
+    "stars": 3955,
+    "forks": 303,
+    "stars_today": 25
    },
    {
     "rank": 6,
@@ -455,9 +445,9 @@
     "url": "https://github.com/google-gemini/gemini-api-cli",
     "description": "Star google-gemini / gemini-api-cli An (experimental) CLI for the Gemini API",
     "language": "Go",
-    "stars": 6293,
-    "forks": 465,
-    "stars_today": 192
+    "stars": 6350,
+    "forks": 470,
+    "stars_today": 228
    },
    {
     "rank": 7,
@@ -465,9 +455,9 @@
     "url": "https://github.com/infiniflow/ragflow",
     "description": "Star infiniflow / ragflow RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
     "language": "Go",
-    "stars": 97461,
-    "forks": 11952,
-    "stars_today": 467
+    "stars": 97492,
+    "forks": 11959,
+    "stars_today": 421
    },
    {
     "rank": 8,
@@ -475,9 +465,9 @@
     "url": "https://github.com/google/osv-scanner",
     "description": "Star google / osv-scanner Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
     "language": "Go",
-    "stars": 12320,
-    "forks": 963,
-    "stars_today": 310
+    "stars": 12348,
+    "forks": 965,
+    "stars_today": 358
    },
    {
     "rank": 9,
@@ -485,9 +475,9 @@
     "url": "https://github.com/t8y2/motty",
     "description": "Star t8y2 / motty SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
     "language": "Go",
-    "stars": 6489,
-    "forks": 600,
-    "stars_today": 304
+    "stars": 6531,
+    "forks": 602,
+    "stars_today": 271
    },
    {
     "rank": 10,
@@ -495,9 +485,9 @@
     "url": "https://github.com/pingcap/tidb",
     "description": "Star pingcap / tidb TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbo",
     "language": "Go",
-    "stars": 40906,
+    "stars": 40909,
     "forks": 6376,
-    "stars_today": 5
+    "stars_today": 3
    },
    {
     "rank": 11,
@@ -505,9 +495,9 @@
     "url": "https://github.com/binwiederhier/ntfy",
     "description": "Sponsor Star binwiederhier / ntfy Send push notifications to your phone or desktop using PUT/POST",
     "language": "Go",
-    "stars": 36514,
-    "forks": 1865,
-    "stars_today": 40
+    "stars": 36619,
+    "forks": 1871,
+    "stars_today": 42
    },
    {
     "rank": 12,
@@ -515,9 +505,9 @@
     "url": "https://github.com/RuoJi6/ARTEX",
     "description": "Star RuoJi6 / ARTEX Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
     "language": "Go",
-    "stars": 4695,
-    "forks": 2701,
-    "stars_today": 68
+    "stars": 4705,
+    "forks": 2709,
+    "stars_today": 76
    },
    {
     "rank": 13,
@@ -525,9 +515,9 @@
     "url": "https://github.com/Silo-Server/silo-server",
     "description": "Star Silo-Server / silo-server Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.",
     "language": "Go",
-    "stars": 1661,
-    "forks": 167,
-    "stars_today": 14
+    "stars": 1678,
+    "forks": 168,
+    "stars_today": 15
    },
    {
     "rank": 14,
@@ -535,9 +525,9 @@
     "url": "https://github.com/multica-ai/multica",
     "description": "Star multica-ai / multica The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
     "language": "Go",
-    "stars": 62610,
-    "forks": 8211,
-    "stars_today": 156
+    "stars": 62622,
+    "forks": 8214,
+    "stars_today": 165
    },
    {
     "rank": 15,
@@ -545,9 +535,9 @@
     "url": "https://github.com/AlexxIT/go2rtc",
     "description": "Star AlexxIT / go2rtc Ultimate camera streaming application and universal low-latency media gateway",
     "language": "Go",
-    "stars": 15081,
+    "stars": 15085,
     "forks": 1652,
-    "stars_today": 18
+    "stars_today": 19
    },
    {
     "rank": 16,
@@ -555,9 +545,9 @@
     "url": "https://github.com/kubernetes-sigs/gateway-api",
     "description": "Star kubernetes-sigs / gateway-api Repository for the next iteration of composite service (e.g. Ingress) and load balancing APIs.",
     "language": "Go",
-    "stars": 3101,
+    "stars": 3104,
     "forks": 847,
-    "stars_today": 0
+    "stars_today": 1
    },
    {
     "rank": 17,
@@ -565,7 +555,7 @@
     "url": "https://github.com/gogs/gogs",
     "description": "Star gogs / gogs The painless way to host your own Git service",
     "language": "Go",
-    "stars": 48102,
+    "stars": 48104,
     "forks": 5083,
     "stars_today": 7
    },
@@ -575,9 +565,9 @@
     "url": "https://github.com/loft-sh/vcluster",
     "description": "Star loft-sh / vcluster vCluster creates tenant clusters: fully isolated environments delivered as managed Kubernetes, or as the foundation for Slurm, Ray, Run:ai and inference clusters. Each gets its",
     "language": "Go",
-    "stars": 11502,
+    "stars": 11508,
     "forks": 661,
-    "stars_today": 10
+    "stars_today": 9
    },
    {
     "rank": 19,
@@ -585,9 +575,9 @@
     "url": "https://github.com/henrygd/beszel",
     "description": "Star henrygd / beszel Lightweight server monitoring with historical data, docker stats, and alerts.",
     "language": "Go",
-    "stars": 28608,
-    "forks": 1302,
-    "stars_today": 45
+    "stars": 28629,
+    "forks": 1306,
+    "stars_today": 50
    },
    {
     "rank": 20,
@@ -595,9 +585,9 @@
     "url": "https://github.com/go-gost/gost",
     "description": "Star go-gost / gost GO Simple Tunnel - a simple tunnel written in golang",
     "language": "Go",
-    "stars": 8145,
+    "stars": 8149,
     "forks": 883,
-    "stars_today": 8
+    "stars_today": 9
    }
   ]
  }
